@@ -1,0 +1,6 @@
+{
+  "name": "Torre Tática",
+  "description": "Jogo 3D de Contra-Squad inspirado em Clock Tower com mira grudando, puxada de capa, loja por rodadas, sensibilidade e HUD personalizável.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
